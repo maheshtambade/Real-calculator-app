@@ -1,1 +1,2 @@
 ## 🚀 Usage
+Run the program from your terminal:
