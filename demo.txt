@@ -6,5 +6,6 @@ Run the program from your terminal:
 Enter first number: 15
 Select operation (+, -, *, /): *
 Enter second number: 4
+
 Result: 15.0 * 4.0 = 60.0
 ```
