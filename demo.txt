@@ -1,5 +1,6 @@
 ## 🚀 Usage
 Run the program from your terminal:
+
 ### Example Session
 ```text
 Enter first number: 15
