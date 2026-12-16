@@ -1,2 +1,7 @@
 ## 🚀 Usage
 Run the program from your terminal:
+### Example Session
+```text
+Enter first number: 15
+Select operation (+, -, *, /): *
+Enter second number: 4
