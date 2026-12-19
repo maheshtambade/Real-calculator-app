@@ -15,10 +15,6 @@ Built With
 • [Language/Framework 1] (e.g., HTML, CSS, JavaScript / Python / React / Java)
 • [Library/Tool 2] (if applicable)
 
-Getting Started
 
-Follow these steps to run the project locally on your machine.
-
-Prerequisites
 
 
