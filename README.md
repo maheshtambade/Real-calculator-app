@@ -12,7 +12,7 @@ Features
 
 Built With
 
-• [Language/Framework 1] (e.g., HTML, CSS, JavaScript / Python / React / Java)
+• [Language/Framework 1] (e.g., HTML, CSS, JavaScript )
 
 
 
