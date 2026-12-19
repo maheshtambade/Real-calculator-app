@@ -21,5 +21,4 @@ Follow these steps to run the project locally on your machine.
 
 Prerequisites
 
-• Make sure you have [Required Software, e.g., Python 3.x / Node.js / a modern web browser] installed.
 
