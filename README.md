@@ -10,7 +10,7 @@ Features
 • Keyboard Support: Type numbers and operators directly from your keyboard (remove if not applicable).
 • Responsive Design: Works cleanly across desktop and mobile screens (remove if not applicable).
 .......
-Built With
+Built With following
 
 • [Language/Framework 1] (e.g., HTML, CSS, JavaScript )
 
