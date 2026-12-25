@@ -9,7 +9,7 @@ Features
 • Decimal Support: Handles floating-point calculations smoothly.
 • Keyboard Support: Type numbers and operators directly from your keyboard (remove if not applicable).
 • Responsive Design: Works cleanly across desktop and mobile screens (remove if not applicable).
-...
+.......
 Built With
 
 • [Language/Framework 1] (e.g., HTML, CSS, JavaScript )
