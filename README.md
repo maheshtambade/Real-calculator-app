@@ -1,6 +1,6 @@
 Calculator App
 
-A Simple, Responsive calculator application designed to perform basic arithmetic operations Quickly and Accurately.
+A Simple, Responsive calculator Application designed to perform basic arithmetic operations Quickly and Accurately.
 
 Features
 
